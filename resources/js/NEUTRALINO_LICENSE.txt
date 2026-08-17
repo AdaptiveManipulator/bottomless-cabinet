@@ -1,0 +1,3 @@
+The bundled neutralino.js client library is part of the Neutralino.js
+project (https://neutralino.js.org), licensed under the MIT License.
+Copyright (c) Neutralinojs org.
