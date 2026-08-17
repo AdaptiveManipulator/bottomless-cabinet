@@ -1,0 +1,9 @@
+# build output
+dist/
+bin/
+*.exe
+*.log
+
+# your personal data — never commit these
+cabinet.json
+storage-location.txt
