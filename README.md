@@ -41,3 +41,8 @@ excluded via `.gitignore` — don't commit your own stash.
 The app code here is provided as-is. The bundled `resources/js/neutralino.js`
 client library is MIT-licensed by the Neutralino.js project — see
 `resources/js/NEUTRALINO_LICENSE.txt`.
+
+### Project Preview
+Here is how the application looks in action:
+![First screenshot](BC_screen_1.png)
+![Second screenshot](BC_screen_2.png)
